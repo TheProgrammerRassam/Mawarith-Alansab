@@ -1,0 +1,1115 @@
+{
+    "metadata": {
+        "source": "Arabian Pedigree & Inheritance Engine",
+        "version": "2.0",
+        "export_date": "2026-02-02T02:24:37.745868",
+        "total_members": 52,
+        "shariah_status": "Strict Genealogy Trust"
+    },
+    "members": [
+        {
+            "id": "ccc0a467-6992-4dee-93d7-c99dd29b847f",
+            "name": "الجد الأكبر (سليمان)",
+            "gender": "ذكر",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 0,
+            "father_id": null,
+            "mother_id": null,
+            "spouse_id": null,
+            "wives_ids": [
+                "0045c611-6e3a-43d8-b7e6-9411884557af",
+                "821fdd4f-3f5f-4718-8ddf-8e01281701b4",
+                "0661b4a2-547b-4b1c-aa4b-725b58f557f4"
+            ],
+            "parents_ids": [],
+            "children_ids": [
+                "3fb63920-8bd5-4891-9999-e3d1b54279a8",
+                "1e6c5958-94f5-4e9c-a230-b31bf557d38c",
+                "675dbb3e-ef76-4ce9-893d-9927110d14fe",
+                "8815b883-25fe-4744-8260-1a1294e7a472",
+                "ce4ad4bc-524c-49a1-b938-e3513c3dad51",
+                "fc41cbe8-dae3-46e2-90a7-420488503099",
+                "39f5bb56-c9a2-47a1-9ff4-d6dc54d41b2a",
+                "84a98028-57b9-45a1-ae9b-bf6c399da99b",
+                "57cc09c1-45c5-4cd9-96ea-bb09a32f458c",
+                "404a50b4-8585-438b-8adf-13d30102b950",
+                "590167e2-acb4-4da1-b2bd-c5fdb5554374",
+                "81cc01cf-77a1-4cc3-9fe2-84c55d825016",
+                "6693afd6-d5be-41d8-b502-7224bac2602e",
+                "02a4845a-0182-461e-8b7f-fe972ef45927"
+            ],
+            "spouse_ids": [
+                "0045c611-6e3a-43d8-b7e6-9411884557af",
+                "821fdd4f-3f5f-4718-8ddf-8e01281701b4",
+                "0661b4a2-547b-4b1c-aa4b-725b58f557f4"
+            ],
+            "impediments": []
+        },
+        {
+            "id": "0045c611-6e3a-43d8-b7e6-9411884557af",
+            "name": "الزوجة الأولى (فاطمة)",
+            "gender": "أنثى",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 0,
+            "father_id": null,
+            "mother_id": null,
+            "spouse_id": "ccc0a467-6992-4dee-93d7-c99dd29b847f",
+            "wives_ids": [],
+            "parents_ids": [],
+            "children_ids": [
+                "1e6c5958-94f5-4e9c-a230-b31bf557d38c",
+                "675dbb3e-ef76-4ce9-893d-9927110d14fe",
+                "39f5bb56-c9a2-47a1-9ff4-d6dc54d41b2a",
+                "84a98028-57b9-45a1-ae9b-bf6c399da99b",
+                "57cc09c1-45c5-4cd9-96ea-bb09a32f458c",
+                "6693afd6-d5be-41d8-b502-7224bac2602e"
+            ],
+            "spouse_ids": [
+                "ccc0a467-6992-4dee-93d7-c99dd29b847f"
+            ],
+            "impediments": []
+        },
+        {
+            "id": "821fdd4f-3f5f-4718-8ddf-8e01281701b4",
+            "name": "الزوجة الثانية (خديجة)",
+            "gender": "أنثى",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 0,
+            "father_id": null,
+            "mother_id": null,
+            "spouse_id": "ccc0a467-6992-4dee-93d7-c99dd29b847f",
+            "wives_ids": [],
+            "parents_ids": [],
+            "children_ids": [
+                "fc41cbe8-dae3-46e2-90a7-420488503099",
+                "8815b883-25fe-4744-8260-1a1294e7a472",
+                "81cc01cf-77a1-4cc3-9fe2-84c55d825016",
+                "590167e2-acb4-4da1-b2bd-c5fdb5554374"
+            ],
+            "spouse_ids": [
+                "ccc0a467-6992-4dee-93d7-c99dd29b847f"
+            ],
+            "impediments": []
+        },
+        {
+            "id": "0661b4a2-547b-4b1c-aa4b-725b58f557f4",
+            "name": "الزوجة الثالثة (عائشة)",
+            "gender": "أنثى",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 0,
+            "father_id": null,
+            "mother_id": null,
+            "spouse_id": "ccc0a467-6992-4dee-93d7-c99dd29b847f",
+            "wives_ids": [],
+            "parents_ids": [],
+            "children_ids": [
+                "3fb63920-8bd5-4891-9999-e3d1b54279a8",
+                "ce4ad4bc-524c-49a1-b938-e3513c3dad51",
+                "404a50b4-8585-438b-8adf-13d30102b950",
+                "02a4845a-0182-461e-8b7f-fe972ef45927"
+            ],
+            "spouse_ids": [
+                "ccc0a467-6992-4dee-93d7-c99dd29b847f"
+            ],
+            "impediments": []
+        },
+        {
+            "id": "5757c7c8-1311-49ac-a7e3-7e593b5116fe",
+            "name": "الأخ المهاجر (عمر)",
+            "gender": "ذكر",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 0,
+            "father_id": null,
+            "mother_id": null,
+            "spouse_id": null,
+            "wives_ids": [],
+            "parents_ids": [],
+            "children_ids": [],
+            "spouse_ids": [],
+            "impediments": []
+        },
+        {
+            "id": "d6e663a1-ea3f-4fc6-9574-8d2a4ba5029d",
+            "name": "العمة الطيبة (زينب)",
+            "gender": "أنثى",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 0,
+            "father_id": null,
+            "mother_id": null,
+            "spouse_id": null,
+            "wives_ids": [],
+            "parents_ids": [],
+            "children_ids": [],
+            "spouse_ids": [],
+            "impediments": []
+        },
+        {
+            "id": "57cc09c1-45c5-4cd9-96ea-bb09a32f458c",
+            "name": "ابن فاطمة 1",
+            "gender": "ذكر",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 1,
+            "father_id": "ccc0a467-6992-4dee-93d7-c99dd29b847f",
+            "mother_id": "0045c611-6e3a-43d8-b7e6-9411884557af",
+            "spouse_id": null,
+            "wives_ids": [
+                "d4c7df33-923e-40a8-b53a-cef6482b998c"
+            ],
+            "parents_ids": [
+                "0045c611-6e3a-43d8-b7e6-9411884557af",
+                "ccc0a467-6992-4dee-93d7-c99dd29b847f"
+            ],
+            "children_ids": [
+                "b1dad76f-d294-49bb-9f96-f7a279223464",
+                "2aba00ff-9f6a-42a3-bfc1-3611feadc6c0",
+                "59815bef-617f-451a-9b9c-6244aa4c8694"
+            ],
+            "spouse_ids": [
+                "d4c7df33-923e-40a8-b53a-cef6482b998c"
+            ],
+            "impediments": []
+        },
+        {
+            "id": "84a98028-57b9-45a1-ae9b-bf6c399da99b",
+            "name": "ابن فاطمة 2",
+            "gender": "ذكر",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 1,
+            "father_id": "ccc0a467-6992-4dee-93d7-c99dd29b847f",
+            "mother_id": "0045c611-6e3a-43d8-b7e6-9411884557af",
+            "spouse_id": null,
+            "wives_ids": [
+                "c79417b1-1007-4249-9fe3-470496e972f4"
+            ],
+            "parents_ids": [
+                "0045c611-6e3a-43d8-b7e6-9411884557af",
+                "ccc0a467-6992-4dee-93d7-c99dd29b847f"
+            ],
+            "children_ids": [
+                "8c6025b6-4e7a-4b70-aa27-c9a6e43a842b",
+                "2c61b238-99bd-4f9c-a2ee-326ad11fa2de",
+                "f5a5b205-1c47-4e2e-9b9f-0974b0fa4a68"
+            ],
+            "spouse_ids": [
+                "c79417b1-1007-4249-9fe3-470496e972f4"
+            ],
+            "impediments": []
+        },
+        {
+            "id": "39f5bb56-c9a2-47a1-9ff4-d6dc54d41b2a",
+            "name": "ابن فاطمة 3",
+            "gender": "ذكر",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 1,
+            "father_id": "ccc0a467-6992-4dee-93d7-c99dd29b847f",
+            "mother_id": "0045c611-6e3a-43d8-b7e6-9411884557af",
+            "spouse_id": null,
+            "wives_ids": [
+                "fb4d0d2d-ad9c-4c4e-9e96-b58b32ac2244"
+            ],
+            "parents_ids": [
+                "0045c611-6e3a-43d8-b7e6-9411884557af",
+                "ccc0a467-6992-4dee-93d7-c99dd29b847f"
+            ],
+            "children_ids": [
+                "8792ef54-97ce-460b-b074-4ef9b37dc315",
+                "ed58a7a3-7347-484d-80d1-86e351f9c5bc",
+                "fed56f88-e475-413c-8254-69a58b0ec309"
+            ],
+            "spouse_ids": [
+                "fb4d0d2d-ad9c-4c4e-9e96-b58b32ac2244"
+            ],
+            "impediments": []
+        },
+        {
+            "id": "6693afd6-d5be-41d8-b502-7224bac2602e",
+            "name": "بنت فاطمة 1",
+            "gender": "أنثى",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 1,
+            "father_id": "ccc0a467-6992-4dee-93d7-c99dd29b847f",
+            "mother_id": "0045c611-6e3a-43d8-b7e6-9411884557af",
+            "spouse_id": "735823fd-9f70-48f3-90bc-29b47b99271a",
+            "wives_ids": [],
+            "parents_ids": [
+                "0045c611-6e3a-43d8-b7e6-9411884557af",
+                "ccc0a467-6992-4dee-93d7-c99dd29b847f"
+            ],
+            "children_ids": [
+                "fe7742e9-f8f1-4c7a-aa72-14b94571f0e1",
+                "770edca0-9c2f-4829-aa29-4b1528ee79cf",
+                "9daa7157-bb3d-4ecd-895e-6a4e50c02b09"
+            ],
+            "spouse_ids": [
+                "735823fd-9f70-48f3-90bc-29b47b99271a"
+            ],
+            "impediments": []
+        },
+        {
+            "id": "8815b883-25fe-4744-8260-1a1294e7a472",
+            "name": "ابن خديجة 1",
+            "gender": "ذكر",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 1,
+            "father_id": "ccc0a467-6992-4dee-93d7-c99dd29b847f",
+            "mother_id": "821fdd4f-3f5f-4718-8ddf-8e01281701b4",
+            "spouse_id": null,
+            "wives_ids": [
+                "ad07ad5d-2879-4576-8ab0-73151ecd5514"
+            ],
+            "parents_ids": [
+                "821fdd4f-3f5f-4718-8ddf-8e01281701b4",
+                "ccc0a467-6992-4dee-93d7-c99dd29b847f"
+            ],
+            "children_ids": [
+                "ff5d7381-ac78-44e5-8f43-8c5cdabef152",
+                "c9cadbd2-5942-43a9-adac-d2c6ad06698d",
+                "cd36036f-b66b-47eb-88f8-72d27a5ea6a6"
+            ],
+            "spouse_ids": [
+                "ad07ad5d-2879-4576-8ab0-73151ecd5514"
+            ],
+            "impediments": []
+        },
+        {
+            "id": "590167e2-acb4-4da1-b2bd-c5fdb5554374",
+            "name": "ابن خديجة 2",
+            "gender": "ذكر",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 1,
+            "father_id": "ccc0a467-6992-4dee-93d7-c99dd29b847f",
+            "mother_id": "821fdd4f-3f5f-4718-8ddf-8e01281701b4",
+            "spouse_id": null,
+            "wives_ids": [
+                "f7d30f5e-2d56-4120-947e-9d969813481f"
+            ],
+            "parents_ids": [
+                "821fdd4f-3f5f-4718-8ddf-8e01281701b4",
+                "ccc0a467-6992-4dee-93d7-c99dd29b847f"
+            ],
+            "children_ids": [
+                "a0d55a6f-c284-4172-a49f-16185a0fd567",
+                "ec078e67-047c-46ac-904d-894301fe0270",
+                "eab55f62-6273-4092-8612-e2b57032469f"
+            ],
+            "spouse_ids": [
+                "f7d30f5e-2d56-4120-947e-9d969813481f"
+            ],
+            "impediments": []
+        },
+        {
+            "id": "81cc01cf-77a1-4cc3-9fe2-84c55d825016",
+            "name": "ابن خديجة 3",
+            "gender": "ذكر",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 1,
+            "father_id": "ccc0a467-6992-4dee-93d7-c99dd29b847f",
+            "mother_id": "821fdd4f-3f5f-4718-8ddf-8e01281701b4",
+            "spouse_id": null,
+            "wives_ids": [
+                "368616cc-4061-4b8c-902f-5766dbaf426c"
+            ],
+            "parents_ids": [
+                "821fdd4f-3f5f-4718-8ddf-8e01281701b4",
+                "ccc0a467-6992-4dee-93d7-c99dd29b847f"
+            ],
+            "children_ids": [
+                "acb008ae-91c7-47c8-ba55-e9e58f7dfa31",
+                "f73cc706-da14-4e3d-ab68-d0de037a9ff4",
+                "958b49df-772c-4bd7-b610-b2cae9c11678"
+            ],
+            "spouse_ids": [
+                "368616cc-4061-4b8c-902f-5766dbaf426c"
+            ],
+            "impediments": []
+        },
+        {
+            "id": "fc41cbe8-dae3-46e2-90a7-420488503099",
+            "name": "بنت خديجة 1",
+            "gender": "أنثى",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 1,
+            "father_id": "ccc0a467-6992-4dee-93d7-c99dd29b847f",
+            "mother_id": "821fdd4f-3f5f-4718-8ddf-8e01281701b4",
+            "spouse_id": null,
+            "wives_ids": [],
+            "parents_ids": [
+                "821fdd4f-3f5f-4718-8ddf-8e01281701b4",
+                "ccc0a467-6992-4dee-93d7-c99dd29b847f"
+            ],
+            "children_ids": [],
+            "spouse_ids": [],
+            "impediments": []
+        },
+        {
+            "id": "02a4845a-0182-461e-8b7f-fe972ef45927",
+            "name": "ابن عائشة 1",
+            "gender": "ذكر",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 1,
+            "father_id": "ccc0a467-6992-4dee-93d7-c99dd29b847f",
+            "mother_id": "0661b4a2-547b-4b1c-aa4b-725b58f557f4",
+            "spouse_id": null,
+            "wives_ids": [
+                "b6f6f4a9-844b-42c9-8756-fe25cb109830"
+            ],
+            "parents_ids": [
+                "0661b4a2-547b-4b1c-aa4b-725b58f557f4",
+                "ccc0a467-6992-4dee-93d7-c99dd29b847f"
+            ],
+            "children_ids": [
+                "1f9ed9f5-4495-48be-9f1a-d3c3de0f43a3",
+                "16846fbf-01de-4715-88a8-2f1ecead9b0f",
+                "cfdaebdb-4ee5-48bc-9247-4583c9bded95"
+            ],
+            "spouse_ids": [
+                "b6f6f4a9-844b-42c9-8756-fe25cb109830"
+            ],
+            "impediments": []
+        },
+        {
+            "id": "404a50b4-8585-438b-8adf-13d30102b950",
+            "name": "ابن عائشة 2",
+            "gender": "ذكر",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 1,
+            "father_id": "ccc0a467-6992-4dee-93d7-c99dd29b847f",
+            "mother_id": "0661b4a2-547b-4b1c-aa4b-725b58f557f4",
+            "spouse_id": null,
+            "wives_ids": [],
+            "parents_ids": [
+                "0661b4a2-547b-4b1c-aa4b-725b58f557f4",
+                "ccc0a467-6992-4dee-93d7-c99dd29b847f"
+            ],
+            "children_ids": [],
+            "spouse_ids": [],
+            "impediments": []
+        },
+        {
+            "id": "3fb63920-8bd5-4891-9999-e3d1b54279a8",
+            "name": "ابن عائشة 3",
+            "gender": "ذكر",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 1,
+            "father_id": "ccc0a467-6992-4dee-93d7-c99dd29b847f",
+            "mother_id": "0661b4a2-547b-4b1c-aa4b-725b58f557f4",
+            "spouse_id": null,
+            "wives_ids": [],
+            "parents_ids": [
+                "0661b4a2-547b-4b1c-aa4b-725b58f557f4",
+                "ccc0a467-6992-4dee-93d7-c99dd29b847f"
+            ],
+            "children_ids": [],
+            "spouse_ids": [],
+            "impediments": []
+        },
+        {
+            "id": "ce4ad4bc-524c-49a1-b938-e3513c3dad51",
+            "name": "بنت عائشة 1",
+            "gender": "أنثى",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 1,
+            "father_id": "ccc0a467-6992-4dee-93d7-c99dd29b847f",
+            "mother_id": "0661b4a2-547b-4b1c-aa4b-725b58f557f4",
+            "spouse_id": null,
+            "wives_ids": [],
+            "parents_ids": [
+                "0661b4a2-547b-4b1c-aa4b-725b58f557f4",
+                "ccc0a467-6992-4dee-93d7-c99dd29b847f"
+            ],
+            "children_ids": [],
+            "spouse_ids": [],
+            "impediments": []
+        },
+        {
+            "id": "d4c7df33-923e-40a8-b53a-cef6482b998c",
+            "name": "زوجة ابن فاطمة 1",
+            "gender": "أنثى",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 1,
+            "father_id": null,
+            "mother_id": null,
+            "spouse_id": "57cc09c1-45c5-4cd9-96ea-bb09a32f458c",
+            "wives_ids": [],
+            "parents_ids": [],
+            "children_ids": [
+                "b1dad76f-d294-49bb-9f96-f7a279223464",
+                "2aba00ff-9f6a-42a3-bfc1-3611feadc6c0",
+                "59815bef-617f-451a-9b9c-6244aa4c8694"
+            ],
+            "spouse_ids": [
+                "57cc09c1-45c5-4cd9-96ea-bb09a32f458c"
+            ],
+            "impediments": []
+        },
+        {
+            "id": "c79417b1-1007-4249-9fe3-470496e972f4",
+            "name": "زوجة ابن فاطمة 2",
+            "gender": "أنثى",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 1,
+            "father_id": null,
+            "mother_id": null,
+            "spouse_id": "84a98028-57b9-45a1-ae9b-bf6c399da99b",
+            "wives_ids": [],
+            "parents_ids": [],
+            "children_ids": [
+                "8c6025b6-4e7a-4b70-aa27-c9a6e43a842b",
+                "2c61b238-99bd-4f9c-a2ee-326ad11fa2de",
+                "f5a5b205-1c47-4e2e-9b9f-0974b0fa4a68"
+            ],
+            "spouse_ids": [
+                "84a98028-57b9-45a1-ae9b-bf6c399da99b"
+            ],
+            "impediments": []
+        },
+        {
+            "id": "fb4d0d2d-ad9c-4c4e-9e96-b58b32ac2244",
+            "name": "زوجة ابن فاطمة 3",
+            "gender": "أنثى",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 1,
+            "father_id": null,
+            "mother_id": null,
+            "spouse_id": "39f5bb56-c9a2-47a1-9ff4-d6dc54d41b2a",
+            "wives_ids": [],
+            "parents_ids": [],
+            "children_ids": [
+                "8792ef54-97ce-460b-b074-4ef9b37dc315",
+                "ed58a7a3-7347-484d-80d1-86e351f9c5bc",
+                "fed56f88-e475-413c-8254-69a58b0ec309"
+            ],
+            "spouse_ids": [
+                "39f5bb56-c9a2-47a1-9ff4-d6dc54d41b2a"
+            ],
+            "impediments": []
+        },
+        {
+            "id": "ad07ad5d-2879-4576-8ab0-73151ecd5514",
+            "name": "زوجة ابن خديجة 1",
+            "gender": "أنثى",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 1,
+            "father_id": null,
+            "mother_id": null,
+            "spouse_id": "8815b883-25fe-4744-8260-1a1294e7a472",
+            "wives_ids": [],
+            "parents_ids": [],
+            "children_ids": [
+                "ff5d7381-ac78-44e5-8f43-8c5cdabef152",
+                "c9cadbd2-5942-43a9-adac-d2c6ad06698d",
+                "cd36036f-b66b-47eb-88f8-72d27a5ea6a6"
+            ],
+            "spouse_ids": [
+                "8815b883-25fe-4744-8260-1a1294e7a472"
+            ],
+            "impediments": []
+        },
+        {
+            "id": "f7d30f5e-2d56-4120-947e-9d969813481f",
+            "name": "زوجة ابن خديجة 2",
+            "gender": "أنثى",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 1,
+            "father_id": null,
+            "mother_id": null,
+            "spouse_id": "590167e2-acb4-4da1-b2bd-c5fdb5554374",
+            "wives_ids": [],
+            "parents_ids": [],
+            "children_ids": [
+                "a0d55a6f-c284-4172-a49f-16185a0fd567",
+                "ec078e67-047c-46ac-904d-894301fe0270",
+                "eab55f62-6273-4092-8612-e2b57032469f"
+            ],
+            "spouse_ids": [
+                "590167e2-acb4-4da1-b2bd-c5fdb5554374"
+            ],
+            "impediments": []
+        },
+        {
+            "id": "368616cc-4061-4b8c-902f-5766dbaf426c",
+            "name": "زوجة ابن خديجة 3",
+            "gender": "أنثى",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 1,
+            "father_id": null,
+            "mother_id": null,
+            "spouse_id": "81cc01cf-77a1-4cc3-9fe2-84c55d825016",
+            "wives_ids": [],
+            "parents_ids": [],
+            "children_ids": [
+                "acb008ae-91c7-47c8-ba55-e9e58f7dfa31",
+                "f73cc706-da14-4e3d-ab68-d0de037a9ff4",
+                "958b49df-772c-4bd7-b610-b2cae9c11678"
+            ],
+            "spouse_ids": [
+                "81cc01cf-77a1-4cc3-9fe2-84c55d825016"
+            ],
+            "impediments": []
+        },
+        {
+            "id": "b6f6f4a9-844b-42c9-8756-fe25cb109830",
+            "name": "زوجة ابن عائشة 1",
+            "gender": "أنثى",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 1,
+            "father_id": null,
+            "mother_id": null,
+            "spouse_id": "02a4845a-0182-461e-8b7f-fe972ef45927",
+            "wives_ids": [],
+            "parents_ids": [],
+            "children_ids": [
+                "1f9ed9f5-4495-48be-9f1a-d3c3de0f43a3",
+                "16846fbf-01de-4715-88a8-2f1ecead9b0f",
+                "cfdaebdb-4ee5-48bc-9247-4583c9bded95"
+            ],
+            "spouse_ids": [
+                "02a4845a-0182-461e-8b7f-fe972ef45927"
+            ],
+            "impediments": []
+        },
+        {
+            "id": "735823fd-9f70-48f3-90bc-29b47b99271a",
+            "name": "زوج بنت فاطمة",
+            "gender": "ذكر",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 1,
+            "father_id": null,
+            "mother_id": null,
+            "spouse_id": null,
+            "wives_ids": [
+                "6693afd6-d5be-41d8-b502-7224bac2602e"
+            ],
+            "parents_ids": [],
+            "children_ids": [
+                "fe7742e9-f8f1-4c7a-aa72-14b94571f0e1",
+                "770edca0-9c2f-4829-aa29-4b1528ee79cf",
+                "9daa7157-bb3d-4ecd-895e-6a4e50c02b09"
+            ],
+            "spouse_ids": [
+                "6693afd6-d5be-41d8-b502-7224bac2602e"
+            ],
+            "impediments": []
+        },
+        {
+            "id": "59815bef-617f-451a-9b9c-6244aa4c8694",
+            "name": "حفيد ابن فاطمة 1 1",
+            "gender": "أنثى",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 2,
+            "father_id": "57cc09c1-45c5-4cd9-96ea-bb09a32f458c",
+            "mother_id": "d4c7df33-923e-40a8-b53a-cef6482b998c",
+            "spouse_id": null,
+            "wives_ids": [],
+            "parents_ids": [
+                "d4c7df33-923e-40a8-b53a-cef6482b998c",
+                "57cc09c1-45c5-4cd9-96ea-bb09a32f458c"
+            ],
+            "children_ids": [],
+            "spouse_ids": [],
+            "impediments": []
+        },
+        {
+            "id": "2aba00ff-9f6a-42a3-bfc1-3611feadc6c0",
+            "name": "حفيد ابن فاطمة 1 2",
+            "gender": "أنثى",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 2,
+            "father_id": "57cc09c1-45c5-4cd9-96ea-bb09a32f458c",
+            "mother_id": "d4c7df33-923e-40a8-b53a-cef6482b998c",
+            "spouse_id": null,
+            "wives_ids": [],
+            "parents_ids": [
+                "d4c7df33-923e-40a8-b53a-cef6482b998c",
+                "57cc09c1-45c5-4cd9-96ea-bb09a32f458c"
+            ],
+            "children_ids": [],
+            "spouse_ids": [],
+            "impediments": []
+        },
+        {
+            "id": "b1dad76f-d294-49bb-9f96-f7a279223464",
+            "name": "حفيد ابن فاطمة 1 3",
+            "gender": "أنثى",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 2,
+            "father_id": "57cc09c1-45c5-4cd9-96ea-bb09a32f458c",
+            "mother_id": "d4c7df33-923e-40a8-b53a-cef6482b998c",
+            "spouse_id": null,
+            "wives_ids": [],
+            "parents_ids": [
+                "d4c7df33-923e-40a8-b53a-cef6482b998c",
+                "57cc09c1-45c5-4cd9-96ea-bb09a32f458c"
+            ],
+            "children_ids": [],
+            "spouse_ids": [],
+            "impediments": []
+        },
+        {
+            "id": "f5a5b205-1c47-4e2e-9b9f-0974b0fa4a68",
+            "name": "حفيد ابن فاطمة 2 1",
+            "gender": "ذكر",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 2,
+            "father_id": "84a98028-57b9-45a1-ae9b-bf6c399da99b",
+            "mother_id": "c79417b1-1007-4249-9fe3-470496e972f4",
+            "spouse_id": null,
+            "wives_ids": [],
+            "parents_ids": [
+                "c79417b1-1007-4249-9fe3-470496e972f4",
+                "84a98028-57b9-45a1-ae9b-bf6c399da99b"
+            ],
+            "children_ids": [],
+            "spouse_ids": [],
+            "impediments": []
+        },
+        {
+            "id": "8c6025b6-4e7a-4b70-aa27-c9a6e43a842b",
+            "name": "حفيد ابن فاطمة 2 2",
+            "gender": "ذكر",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 2,
+            "father_id": "84a98028-57b9-45a1-ae9b-bf6c399da99b",
+            "mother_id": "c79417b1-1007-4249-9fe3-470496e972f4",
+            "spouse_id": null,
+            "wives_ids": [],
+            "parents_ids": [
+                "c79417b1-1007-4249-9fe3-470496e972f4",
+                "84a98028-57b9-45a1-ae9b-bf6c399da99b"
+            ],
+            "children_ids": [],
+            "spouse_ids": [],
+            "impediments": []
+        },
+        {
+            "id": "2c61b238-99bd-4f9c-a2ee-326ad11fa2de",
+            "name": "حفيد ابن فاطمة 2 3",
+            "gender": "ذكر",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 2,
+            "father_id": "84a98028-57b9-45a1-ae9b-bf6c399da99b",
+            "mother_id": "c79417b1-1007-4249-9fe3-470496e972f4",
+            "spouse_id": null,
+            "wives_ids": [],
+            "parents_ids": [
+                "c79417b1-1007-4249-9fe3-470496e972f4",
+                "84a98028-57b9-45a1-ae9b-bf6c399da99b"
+            ],
+            "children_ids": [],
+            "spouse_ids": [],
+            "impediments": []
+        },
+        {
+            "id": "fed56f88-e475-413c-8254-69a58b0ec309",
+            "name": "حفيد ابن فاطمة 3 1",
+            "gender": "أنثى",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 2,
+            "father_id": "39f5bb56-c9a2-47a1-9ff4-d6dc54d41b2a",
+            "mother_id": "fb4d0d2d-ad9c-4c4e-9e96-b58b32ac2244",
+            "spouse_id": null,
+            "wives_ids": [],
+            "parents_ids": [
+                "fb4d0d2d-ad9c-4c4e-9e96-b58b32ac2244",
+                "39f5bb56-c9a2-47a1-9ff4-d6dc54d41b2a"
+            ],
+            "children_ids": [],
+            "spouse_ids": [],
+            "impediments": []
+        },
+        {
+            "id": "ed58a7a3-7347-484d-80d1-86e351f9c5bc",
+            "name": "حفيد ابن فاطمة 3 2",
+            "gender": "أنثى",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 2,
+            "father_id": "39f5bb56-c9a2-47a1-9ff4-d6dc54d41b2a",
+            "mother_id": "fb4d0d2d-ad9c-4c4e-9e96-b58b32ac2244",
+            "spouse_id": null,
+            "wives_ids": [],
+            "parents_ids": [
+                "fb4d0d2d-ad9c-4c4e-9e96-b58b32ac2244",
+                "39f5bb56-c9a2-47a1-9ff4-d6dc54d41b2a"
+            ],
+            "children_ids": [],
+            "spouse_ids": [],
+            "impediments": []
+        },
+        {
+            "id": "8792ef54-97ce-460b-b074-4ef9b37dc315",
+            "name": "حفيد ابن فاطمة 3 3",
+            "gender": "أنثى",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 2,
+            "father_id": "39f5bb56-c9a2-47a1-9ff4-d6dc54d41b2a",
+            "mother_id": "fb4d0d2d-ad9c-4c4e-9e96-b58b32ac2244",
+            "spouse_id": null,
+            "wives_ids": [],
+            "parents_ids": [
+                "fb4d0d2d-ad9c-4c4e-9e96-b58b32ac2244",
+                "39f5bb56-c9a2-47a1-9ff4-d6dc54d41b2a"
+            ],
+            "children_ids": [],
+            "spouse_ids": [],
+            "impediments": []
+        },
+        {
+            "id": "ff5d7381-ac78-44e5-8f43-8c5cdabef152",
+            "name": "حفيد ابن خديجة 1 1",
+            "gender": "ذكر",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 2,
+            "father_id": "8815b883-25fe-4744-8260-1a1294e7a472",
+            "mother_id": "ad07ad5d-2879-4576-8ab0-73151ecd5514",
+            "spouse_id": null,
+            "wives_ids": [],
+            "parents_ids": [
+                "8815b883-25fe-4744-8260-1a1294e7a472",
+                "ad07ad5d-2879-4576-8ab0-73151ecd5514"
+            ],
+            "children_ids": [],
+            "spouse_ids": [],
+            "impediments": []
+        },
+        {
+            "id": "cd36036f-b66b-47eb-88f8-72d27a5ea6a6",
+            "name": "حفيد ابن خديجة 1 2",
+            "gender": "ذكر",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 2,
+            "father_id": "8815b883-25fe-4744-8260-1a1294e7a472",
+            "mother_id": "ad07ad5d-2879-4576-8ab0-73151ecd5514",
+            "spouse_id": null,
+            "wives_ids": [],
+            "parents_ids": [
+                "8815b883-25fe-4744-8260-1a1294e7a472",
+                "ad07ad5d-2879-4576-8ab0-73151ecd5514"
+            ],
+            "children_ids": [],
+            "spouse_ids": [],
+            "impediments": []
+        },
+        {
+            "id": "c9cadbd2-5942-43a9-adac-d2c6ad06698d",
+            "name": "حفيد ابن خديجة 1 3",
+            "gender": "ذكر",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 2,
+            "father_id": "8815b883-25fe-4744-8260-1a1294e7a472",
+            "mother_id": "ad07ad5d-2879-4576-8ab0-73151ecd5514",
+            "spouse_id": null,
+            "wives_ids": [],
+            "parents_ids": [
+                "8815b883-25fe-4744-8260-1a1294e7a472",
+                "ad07ad5d-2879-4576-8ab0-73151ecd5514"
+            ],
+            "children_ids": [],
+            "spouse_ids": [],
+            "impediments": []
+        },
+        {
+            "id": "eab55f62-6273-4092-8612-e2b57032469f",
+            "name": "حفيد ابن خديجة 2 1",
+            "gender": "أنثى",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 2,
+            "father_id": "590167e2-acb4-4da1-b2bd-c5fdb5554374",
+            "mother_id": "f7d30f5e-2d56-4120-947e-9d969813481f",
+            "spouse_id": null,
+            "wives_ids": [],
+            "parents_ids": [
+                "f7d30f5e-2d56-4120-947e-9d969813481f",
+                "590167e2-acb4-4da1-b2bd-c5fdb5554374"
+            ],
+            "children_ids": [],
+            "spouse_ids": [],
+            "impediments": []
+        },
+        {
+            "id": "a0d55a6f-c284-4172-a49f-16185a0fd567",
+            "name": "حفيد ابن خديجة 2 2",
+            "gender": "أنثى",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 2,
+            "father_id": "590167e2-acb4-4da1-b2bd-c5fdb5554374",
+            "mother_id": "f7d30f5e-2d56-4120-947e-9d969813481f",
+            "spouse_id": null,
+            "wives_ids": [],
+            "parents_ids": [
+                "f7d30f5e-2d56-4120-947e-9d969813481f",
+                "590167e2-acb4-4da1-b2bd-c5fdb5554374"
+            ],
+            "children_ids": [],
+            "spouse_ids": [],
+            "impediments": []
+        },
+        {
+            "id": "ec078e67-047c-46ac-904d-894301fe0270",
+            "name": "حفيد ابن خديجة 2 3",
+            "gender": "أنثى",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 2,
+            "father_id": "590167e2-acb4-4da1-b2bd-c5fdb5554374",
+            "mother_id": "f7d30f5e-2d56-4120-947e-9d969813481f",
+            "spouse_id": null,
+            "wives_ids": [],
+            "parents_ids": [
+                "f7d30f5e-2d56-4120-947e-9d969813481f",
+                "590167e2-acb4-4da1-b2bd-c5fdb5554374"
+            ],
+            "children_ids": [],
+            "spouse_ids": [],
+            "impediments": []
+        },
+        {
+            "id": "958b49df-772c-4bd7-b610-b2cae9c11678",
+            "name": "حفيد ابن خديجة 3 1",
+            "gender": "ذكر",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 2,
+            "father_id": "81cc01cf-77a1-4cc3-9fe2-84c55d825016",
+            "mother_id": "368616cc-4061-4b8c-902f-5766dbaf426c",
+            "spouse_id": null,
+            "wives_ids": [],
+            "parents_ids": [
+                "81cc01cf-77a1-4cc3-9fe2-84c55d825016",
+                "368616cc-4061-4b8c-902f-5766dbaf426c"
+            ],
+            "children_ids": [],
+            "spouse_ids": [],
+            "impediments": []
+        },
+        {
+            "id": "f73cc706-da14-4e3d-ab68-d0de037a9ff4",
+            "name": "حفيد ابن خديجة 3 2",
+            "gender": "ذكر",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 2,
+            "father_id": "81cc01cf-77a1-4cc3-9fe2-84c55d825016",
+            "mother_id": "368616cc-4061-4b8c-902f-5766dbaf426c",
+            "spouse_id": null,
+            "wives_ids": [],
+            "parents_ids": [
+                "81cc01cf-77a1-4cc3-9fe2-84c55d825016",
+                "368616cc-4061-4b8c-902f-5766dbaf426c"
+            ],
+            "children_ids": [],
+            "spouse_ids": [],
+            "impediments": []
+        },
+        {
+            "id": "acb008ae-91c7-47c8-ba55-e9e58f7dfa31",
+            "name": "حفيد ابن خديجة 3 3",
+            "gender": "ذكر",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 2,
+            "father_id": "81cc01cf-77a1-4cc3-9fe2-84c55d825016",
+            "mother_id": "368616cc-4061-4b8c-902f-5766dbaf426c",
+            "spouse_id": null,
+            "wives_ids": [],
+            "parents_ids": [
+                "81cc01cf-77a1-4cc3-9fe2-84c55d825016",
+                "368616cc-4061-4b8c-902f-5766dbaf426c"
+            ],
+            "children_ids": [],
+            "spouse_ids": [],
+            "impediments": []
+        },
+        {
+            "id": "16846fbf-01de-4715-88a8-2f1ecead9b0f",
+            "name": "حفيد ابن عائشة 1 1",
+            "gender": "أنثى",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 2,
+            "father_id": "02a4845a-0182-461e-8b7f-fe972ef45927",
+            "mother_id": "b6f6f4a9-844b-42c9-8756-fe25cb109830",
+            "spouse_id": null,
+            "wives_ids": [],
+            "parents_ids": [
+                "b6f6f4a9-844b-42c9-8756-fe25cb109830",
+                "02a4845a-0182-461e-8b7f-fe972ef45927"
+            ],
+            "children_ids": [],
+            "spouse_ids": [],
+            "impediments": []
+        },
+        {
+            "id": "1f9ed9f5-4495-48be-9f1a-d3c3de0f43a3",
+            "name": "حفيد ابن عائشة 1 2",
+            "gender": "أنثى",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 2,
+            "father_id": "02a4845a-0182-461e-8b7f-fe972ef45927",
+            "mother_id": "b6f6f4a9-844b-42c9-8756-fe25cb109830",
+            "spouse_id": null,
+            "wives_ids": [],
+            "parents_ids": [
+                "b6f6f4a9-844b-42c9-8756-fe25cb109830",
+                "02a4845a-0182-461e-8b7f-fe972ef45927"
+            ],
+            "children_ids": [],
+            "spouse_ids": [],
+            "impediments": []
+        },
+        {
+            "id": "cfdaebdb-4ee5-48bc-9247-4583c9bded95",
+            "name": "حفيد ابن عائشة 1 3",
+            "gender": "أنثى",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 2,
+            "father_id": "02a4845a-0182-461e-8b7f-fe972ef45927",
+            "mother_id": "b6f6f4a9-844b-42c9-8756-fe25cb109830",
+            "spouse_id": null,
+            "wives_ids": [],
+            "parents_ids": [
+                "b6f6f4a9-844b-42c9-8756-fe25cb109830",
+                "02a4845a-0182-461e-8b7f-fe972ef45927"
+            ],
+            "children_ids": [],
+            "spouse_ids": [],
+            "impediments": []
+        },
+        {
+            "id": "9daa7157-bb3d-4ecd-895e-6a4e50c02b09",
+            "name": "حفيد بنت فاطمة 1 1",
+            "gender": "ذكر",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 2,
+            "father_id": "735823fd-9f70-48f3-90bc-29b47b99271a",
+            "mother_id": "6693afd6-d5be-41d8-b502-7224bac2602e",
+            "spouse_id": null,
+            "wives_ids": [],
+            "parents_ids": [
+                "735823fd-9f70-48f3-90bc-29b47b99271a",
+                "6693afd6-d5be-41d8-b502-7224bac2602e"
+            ],
+            "children_ids": [],
+            "spouse_ids": [],
+            "impediments": []
+        },
+        {
+            "id": "770edca0-9c2f-4829-aa29-4b1528ee79cf",
+            "name": "حفيد بنت فاطمة 1 2",
+            "gender": "ذكر",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 2,
+            "father_id": "735823fd-9f70-48f3-90bc-29b47b99271a",
+            "mother_id": "6693afd6-d5be-41d8-b502-7224bac2602e",
+            "spouse_id": null,
+            "wives_ids": [],
+            "parents_ids": [
+                "735823fd-9f70-48f3-90bc-29b47b99271a",
+                "6693afd6-d5be-41d8-b502-7224bac2602e"
+            ],
+            "children_ids": [],
+            "spouse_ids": [],
+            "impediments": []
+        },
+        {
+            "id": "fe7742e9-f8f1-4c7a-aa72-14b94571f0e1",
+            "name": "حفيد بنت فاطمة 1 3",
+            "gender": "ذكر",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 2,
+            "father_id": "735823fd-9f70-48f3-90bc-29b47b99271a",
+            "mother_id": "6693afd6-d5be-41d8-b502-7224bac2602e",
+            "spouse_id": null,
+            "wives_ids": [],
+            "parents_ids": [
+                "735823fd-9f70-48f3-90bc-29b47b99271a",
+                "6693afd6-d5be-41d8-b502-7224bac2602e"
+            ],
+            "children_ids": [],
+            "spouse_ids": [],
+            "impediments": []
+        },
+        {
+            "id": "1e6c5958-94f5-4e9c-a230-b31bf557d38c",
+            "name": "الخال العزيز (ياسر)",
+            "gender": "ذكر",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 1,
+            "father_id": "ccc0a467-6992-4dee-93d7-c99dd29b847f",
+            "mother_id": "0045c611-6e3a-43d8-b7e6-9411884557af",
+            "spouse_id": null,
+            "wives_ids": [],
+            "parents_ids": [
+                "0045c611-6e3a-43d8-b7e6-9411884557af",
+                "ccc0a467-6992-4dee-93d7-c99dd29b847f"
+            ],
+            "children_ids": [],
+            "spouse_ids": [],
+            "impediments": []
+        },
+        {
+            "id": "675dbb3e-ef76-4ce9-893d-9927110d14fe",
+            "name": "العمة الحنونة (مريم)",
+            "gender": "أنثى",
+            "is_alive": true,
+            "is_collapsed": false,
+            "generation": 1,
+            "father_id": "ccc0a467-6992-4dee-93d7-c99dd29b847f",
+            "mother_id": "0045c611-6e3a-43d8-b7e6-9411884557af",
+            "spouse_id": null,
+            "wives_ids": [],
+            "parents_ids": [
+                "0045c611-6e3a-43d8-b7e6-9411884557af",
+                "ccc0a467-6992-4dee-93d7-c99dd29b847f"
+            ],
+            "children_ids": [],
+            "spouse_ids": [],
+            "impediments": []
+        }
+    ]
+}

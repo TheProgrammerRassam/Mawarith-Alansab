@@ -1,17 +1,17 @@
-# دليل التشغيل السريع - محرك المواريث العربي
 
-## التثبيت
 
 ### المتطلبات:
 ```bash
 pip3 install customtkinter
+or
+pip3 install requirements.txt
 ```
 
 ## التشغيل
 
 ```bash
-cd "/home/omr/Desktop/المواريث"
-python3 مواريث.py
+cd Mawarith-Alansab
+python3 main.py
 ```
 
 ## الاستخدام
